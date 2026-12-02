@@ -125,6 +125,16 @@ export default [
        bluetoothRequired: true,
        tags: ["tiilt Lab"]
    },
+   // change icons later
+   {
+    name: 'Ball2',
+    extensionId: 'ball2',
+    iconURL: gameballIconURL,
+    insetIconURL: gameballInsetIconURL,
+    description: 'Create projects using ball gestures.',
+    featured: true,
+    tags: ['tiilt Lab']
+    },
 
 //    {
 //         name: (

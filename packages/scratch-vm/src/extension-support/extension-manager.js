@@ -39,7 +39,8 @@ const builtinExtensions = {
     poseBodyMulti: () => require('../extensions/scratch3_pose_bodyMulti'),
     gameballExt: () => require("../extensions/scratch3_gameball"),
     bballDetect: () => require("../extensions/scratch3_bballDetect"),
-    camera: () => require("../extensions/scratch3_camera")
+    camera: () => require("../extensions/scratch3_camera"),
+    ball2: () => require("../extensions/scratch3_ball2")
 };
 
 /**
